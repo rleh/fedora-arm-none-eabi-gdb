@@ -2,7 +2,7 @@
 %define gdb_datarootdir %{_datarootdir}/gdb-%{target}-%{version}
 
 Name:		%{target}-gdb
-Version:	17.2
+Version:	18.1
 Release:	1%{?dist}
 Summary:	GDB for (remote) debugging ARM targets
 Group:		Development/Debuggers
@@ -88,6 +88,9 @@ rm -rf $RPM_BUILD_ROOT%{_prefix}/share/gdb/syscalls
 %{_includedir}/gdb/jit-reader.h
 
 %changelog
+* Wed Dec 23 2026 Raphael Lehmann <raphael+fedora@rleh.de> - 18.1-1
+- Update to 18.1
+
 * Sun May 10 2026 Raphael Lehmann <raphael+fedora@rleh.de> - 17.2-1
 - Update to 17.2
 

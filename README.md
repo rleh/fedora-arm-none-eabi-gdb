@@ -7,12 +7,12 @@ https://copr.fedorainfracloud.org/coprs/rleh/arm-none-eabi-gdb/
 
 Build podman/docker image:
 ```sh
-podman build --tag fedora-rpmbuild:44 --file Dockerfile
+podman build --tag fedora-rpmbuild:45 --file Dockerfile
 ```
 
 Run podman/docker image with spec file and SOURCES/ directory mounted:
 ```sh
-podman run --rm -v ./SOURCES/:/root/rpmbuild/SOURCES/:z -v ./gnu-keyring.gpg:/root/rpmbuild/SOURCES/gnu-keyring.gpg:ro,z -v ./arm-none-eabi-gdb.spec:/root/rpmbuild/SPECS/arm-none-eabi-gdb.spec:ro,z -it fedora-rpmbuild:44
+podman run --rm -v ./SOURCES/:/root/rpmbuild/SOURCES/:z -v ./gnu-keyring.gpg:/root/rpmbuild/SOURCES/gnu-keyring.gpg:ro,z -v ./arm-none-eabi-gdb.spec:/root/rpmbuild/SPECS/arm-none-eabi-gdb.spec:ro,z -it fedora-rpmbuild:45
 ```
 
 Install build dependencies and build (from container shell):
